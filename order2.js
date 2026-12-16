@@ -1,1 +1,0 @@
-console.log("order2.js выполняется");
